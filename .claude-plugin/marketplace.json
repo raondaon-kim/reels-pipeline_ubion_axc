@@ -1,0 +1,15 @@
+{
+  "name": "reels-pipeline-marketplace",
+  "owner": { "name": "김용현" },
+  "metadata": {
+    "description": "Instagram Reels 콘텐츠 자동화 파이프라인 플러그인 마켓플레이스"
+  },
+  "plugins": [
+    {
+      "name": "reels-pipeline",
+      "source": "./",
+      "description": "Instagram Reels 콘텐츠 기획부터 영상 생성까지 자동화하는 파이프라인",
+      "version": "1.0.0"
+    }
+  ]
+}

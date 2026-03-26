@@ -1,0 +1,9 @@
+{
+  "name": "reels-pipeline",
+  "description": "Instagram Reels 콘텐츠 기획부터 영상 생성까지 자동화하는 파이프라인",
+  "version": "1.0.0",
+  "author": {
+    "name": "김용현"
+  },
+  "keywords": ["reels", "instagram", "video", "content", "veo", "pipeline"]
+}
